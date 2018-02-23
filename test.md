@@ -1,3 +1,5 @@
+```xml
+<myxml>
 <?xml version="1.0" encoding="utf-8" ?>
 <!-- SQL XML created by WWW SQL Designer, https://github.com/ondras/wwwsqldesigner/ -->
 <!-- Active URL: http://db.lewagon.com/ -->
@@ -142,3 +144,5 @@
 </key>
 </table>
 </sql>
+</myxml>
+```
